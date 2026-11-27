@@ -1,0 +1,34 @@
+================================
+       SYSTEM REPORT
+================================
+
+1. Current Date and Time:
+Fri Nov 27 16:54:16 UTC 2026
+
+2. Logged-in User:
+root
+
+3. Computer Name:
+DESKTOP-T3LBSPT
+
+4. Operating System:
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+
+5. CPU Information:
+Model name:                      Intel(R) Core(TM) i3-5015U CPU @ 2.10GHz
+
+6. Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           3.0Gi       204Mi       2.7Gi        72Ki       291Mi       2.8Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+7. Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdb        251G  1.5G  237G   1% /
+
+8. Home Directory:
+/root/developer-portfolio
+
+================================
+       REPORT COMPLETED
+================================
