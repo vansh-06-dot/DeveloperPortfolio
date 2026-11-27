@@ -1,0 +1,25 @@
+================================================
+          SYSTEM INFORMATION REPORT
+================================================
+Name: YOUR NAME
+Roll Number: YOUR ROLL NUMBER
+Date: Fri Nov 27 17:07:09 UTC 2026
+------------------------------------------------
+
+1. CPU INFORMATION
+CPU Model: Intel(R) Core(TM) i3-5015U CPU @ 2.10GHz
+Number of Cores: 2
+
+2. MEMORY INFORMATION
+Total Memory: 3.0Gi
+Used Memory: 204Mi
+
+3. TOP 3 PROCESSES BY CPU USAGE
+  PID COMMAND         %CPU
+ 2239 head             300
+ 2228 sysinfo.sh      41.6
+   10 bash             0.0
+
+================================================
+Report generated successfully.
+================================================
