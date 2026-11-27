@@ -1,0 +1,48 @@
+===== HOME DIRECTORY CONTENTS =====
+total 96
+drwx------ 11 root root  4096 Nov 27 15:06 .
+drwxr-xr-x 19 root root  4096 Nov 27 14:44 ..
+-rw-------  1 root root  4865 Nov 26 16:33 .bash_history
+-rw-r--r--  1 root root  3106 Apr 20  2026 .bashrc
+drwx------  3 root root  4096 Oct 31 08:01 .local
+-rw-r--r--  1 root root     0 Nov 27 14:44 .motd_shown
+-rw-r--r--  1 root root   132 Apr 20  2026 .profile
+drwx------  2 root root  4096 Aug 27 14:11 .ssh
+-rw-r--r--  1 root root 13297 Nov 26 15:46 LEARNING_ROADMAP.md
+drwxr-xr-x  2 root root  4096 Oct 31 11:25 cse103_backups
+drwxr-xr-x  3 root root  4096 Oct 31 11:23 cse103_lab
+drwxr-xr-x  3 root root  4096 Oct 31 11:07 cse103_lab2
+drwxr-xr-x  8 root root  4096 Nov 27 15:08 developer-portfolio
+-rw-r--r--  1 root root    18 Oct 31 07:11 mu_folder
+-rwxr--r--  1 root root     9 Oct 31 07:22 my_file
+drwxr-xr-x  2 root root  4096 Oct 31 07:18 my_folder
+drwxr-xr-x  2 root root  4096 Oct 31 11:17 my_lab
+-rw-r--r--  1 root root    41 Nov  2 05:57 number.sh
+drwxr-xr-x  2 root root  4096 Nov  9 08:47 python.sh
+-rwxrwxrwx  1 root root   105 Nov  9 08:44 script.sh
+-rw-r--r--  1 root root    97 Nov  3 05:47 variable.sh
+===== TOP 10 PROCESSES =====
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.0    892   548 ?        Sl   14:56   0:00 /init
+root         8  0.0  0.0    892    76 ?        Ss   14:56   0:00 /init
+root         9  0.0  0.0    892    76 ?        S    14:56   0:01 /init
+root        10  0.0  0.1   6256  5292 pts/0    Ss   14:56   0:02 -bash
+root      1437  121  0.1   7148  4076 pts/0    R+   15:53   0:00 ps aux
+root      1438 57.5  0.2  16292  6656 pts/0    S+   15:53   0:00 head -10
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdb        251G  1.5G  237G   1% /
+tmpfs           1.6G     0  1.6G   0% /mnt/wsl
+tools           153G  123G   30G  81% /init
+none            1.6G  8.0K  1.6G   1% /run
+none            1.6G     0  1.6G   0% /run/lock
+none            1.6G     0  1.6G   0% /run/shm
+none            1.6G     0  1.6G   0% /run/user
+tmpfs           1.6G     0  1.6G   0% /sys/fs/cgroup
+C:\             153G  123G   30G  81% /mnt/c
+D:\             398G   41G  357G  11% /mnt/d
+E:\             381G   16G  365G   5% /mnt/e
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.0Gi       203Mi       2.7Gi        72Ki       290Mi       2.8Gi
+Swap:          1.0Gi          0B       1.0Gi
